@@ -68,6 +68,10 @@ They play the start of a real game with a NetHack built in
 
 ## Licences
 
+This app is part of Dot, and like Dot is free software under the GNU
+General Public License, version 3 or (at your option) any later
+version, with no warranty. See `COPYING` for the full text.
+
 NetHack is under the NetHack General Public License; nethack-el's
 patch is under a modified 3-clause BSD licence. Both are fetched and
 built here, not kept in this repository.

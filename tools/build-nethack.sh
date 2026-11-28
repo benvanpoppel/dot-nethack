@@ -1,4 +1,18 @@
 #!/bin/sh
+# tools/build-nethack.sh - fetches NetHack 3.6.7 and the Lisp window
+# port, and builds the game
+#
+# This file is part of Dot.
+#
+# Dot is free software; you are free to copy and/or modify it under the
+# terms of the GNU General Public License (GPL) as published by the Free
+# Software Foundation - version 3 or, at your option, any later version.
+#
+# Dot is distributed in the hope that it will be useful, but without any
+# warranty; without even the implied warranty of merchantability or
+# fitness for a particular purpose. See the file COPYING for further
+# details.
+
 # Fetch and build NetHack 3.6.7 with nethack-el's Lisp window port, which
 # prints what the game shows as Lisp forms, a line each, instead of
 # drawing a screen; Dot reads them. NetHack keeps its install folder in
