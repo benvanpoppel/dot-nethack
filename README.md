@@ -1,6 +1,6 @@
 # dot-nethack
 
-[NetHack](https://www.nethack.org) 3.6.7 for [Dot](../dot-pre-alpha),
+[NetHack](https://www.nethack.org) 3.6.7 for [Dot](../dot),
 played the braille way. Dot runs the real game, built with
 [nethack-el](https://github.com/emacsmirror/nethack)'s Lisp window port,
 which prints what the game would show as Lisp forms instead of drawing a
@@ -60,7 +60,7 @@ went wrong.
 ## Tests
 
 ```
-make test     # against ../dot-pre-alpha, or DOT_SRC=/path/to/dot
+make test     # against ../dot, or DOT_SRC=/path/to/dot
 ```
 
 They play the start of a real game with a NetHack built in

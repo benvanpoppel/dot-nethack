@@ -23,7 +23,7 @@
 # repository updates the app in Dot. None of it needs sudo.
 
 DOT_HOME ?= $(HOME)/.dot.d
-DOT_SRC ?= ../dot-pre-alpha
+DOT_SRC ?= ../dot
 TEST_NETHACK ?= $(CURDIR)/build/nethack
 
 nethack:

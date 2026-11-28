@@ -12,11 +12,11 @@
 # fitness for a particular purpose. See the file COPYING for further
 # details.
 
-# Tests: NetHack, run against Dot's source (DOT_SRC, or ../dot-pre-alpha
+# Tests: NetHack, run against Dot's source (DOT_SRC, or ../dot
 # beside this repository) and a NetHack built with the Lisp window port
 # (TEST_NETHACK, or build/nethack). make test runs them.
 
-(def dot-src (os/realpath (or (os/getenv "DOT_SRC") "../dot-pre-alpha")))
+(def dot-src (os/realpath (or (os/getenv "DOT_SRC") "../dot")))
 (array/insert module/paths 0 [(string dot-src "/:all:.janet") :source])
 (use test/helpers)
 
