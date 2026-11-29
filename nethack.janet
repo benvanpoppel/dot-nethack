@@ -35,7 +35,7 @@
 #                     spc+123456 backs out
 #   spc+m m           the map, in computer braille, the cursor on you;
 #                     spc+m m again goes back to the messages
-#   spc+i             the status: level, hit points, power, armour,
+#   spc+i spc+i       the status: level, hit points, power, armour,
 #                     experience, turns, and how you are
 #   spc+m c           any command by name, completed with spc+45: kick,
 #                     pray, loot...

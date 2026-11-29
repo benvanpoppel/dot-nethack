@@ -36,7 +36,7 @@ key. What you type goes to the game, as NetHack's own keys:
 | # | A command by name, completed with spc+45: pray, loot, kick... |
 | spc+m m | The map, in computer braille, the cursor on you; again, back |
 | spc+m c | A command by name, as # |
-| spc+i | The status: level, hit points, power, armour, experience, gold, turns, hunger, conditions |
+| spc+i spc+i | The status: level, hit points, power, armour, experience, gold, turns, hunger, conditions |
 
 When NetHack asks a question, it is in the game buffer and on the
 display: type the letter. Dot 8 takes the default and dot 7 is escape.
